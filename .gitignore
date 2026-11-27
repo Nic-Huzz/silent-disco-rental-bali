@@ -48,3 +48,4 @@ quote-*.html
 quote-*.pdf
 *-expenses.html
 *-expenses.pdf
+.env*.local

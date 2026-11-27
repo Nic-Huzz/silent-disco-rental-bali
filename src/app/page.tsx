@@ -12,6 +12,7 @@ import ClientLogos from "@/components/ClientLogos";
 import WhyChooseUs from "@/components/WhyChooseUs";
 import TechSpecs from "@/components/TechSpecs";
 import VideoShowcase from "@/components/VideoShowcase";
+import ConferenceShowcase from "@/components/ConferenceShowcase";
 import TicketSalesSupport from "@/components/TicketSalesSupport";
 import HowItWorks from "@/components/HowItWorks";
 import PriceCalculator from "@/components/PriceCalculator";
@@ -35,6 +36,7 @@ export default function Home() {
         <ClientLogos />
         <TechSpecs />
         <VideoShowcase />
+        <ConferenceShowcase />
         <WhyChooseUs />
         <TicketSalesSupport />
         <HowItWorks />
